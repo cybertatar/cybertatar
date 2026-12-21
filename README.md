@@ -1,74 +1,157 @@
 <p align="center">
-  <img src="assets/hero-banner.png" alt="Daniil Tyncherov — Product Designer" width="100%" />
+  <img src="assets/hero-banner.png" alt="Daniil Tyncherov, Product Designer" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://tyncherov.design">
-    <img src="https://img.shields.io/badge/Portfolio-tyncherov.design-111521?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Портфолио-tyncherov.design-111521?style=for-the-badge&logo=safari&logoColor=white" alt="Портфолио" />
   </a>
   <a href="https://t.me/daniiltyncherov">
-    <img src="https://img.shields.io/badge/Telegram-@daniiltyncherov-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Channel" />
-  </a>
-  <a href="https://t.me/uxuitrainer_bot">
-    <img src="https://img.shields.io/badge/UX_Trainer-@uxuitrainer__bot-2563EB?style=for-the-badge&logo=telegram&logoColor=white" alt="UX Trainer Bot" />
+    <img src="https://img.shields.io/badge/Канал-@daniiltyncherov-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram-канал" />
   </a>
 </p>
 
+## Привет, я Даниил
+
+Продуктовый дизайнер из Санкт-Петербурга. Люблю, когда идея не застревает в макетах, а доезжает до живых пользователей. Поэтому по вечерам я не только рисую в Figma, но и сам довожу свои проекты до релиза: плагины для Figma, нативные приложения под iOS и Android, мини-аппы в Telegram, утилиты для Mac и даже одну игру.
+
+Мне важны честная иерархия, доступность, нативность под каждую платформу (Apple HIG, Material 3) и интерфейсы, которыми приятно пользоваться руками, а не только смотреть на них в Dribbble.
+
+Сейчас ищу новую продуктовую команду. Если вы как раз такая, [пишите](https://t.me/daniiltyncherov).
+
 ---
 
-### Hey, I'm Daniil
+## 🧩 Плагины для Figma
 
-Product designer from Saint Petersburg who enjoys taking ideas past Figma frames all the way to real shipped software. I care deeply about native platform craft (Apple HIG / Liquid Glass on iOS, Material 3 Expressive on Android), clear information hierarchy, accessibility, and interfaces that actually feel good in your hands.
-
-Currently looking for my next strong product team.
-
----
-
-### Flagship Project: UX Trainer Ecosystem
-
-A free, ad-free, offline-capable learning ecosystem for UX/UI designers: **25 topics, 174 handbook lessons, 1,586 interactive questions across 8 mechanics, and 613 custom vector wireframes** in Russian and English. Built natively for every platform without lazy WebView wrappers, unified by live bidirectional sync.
-
-<p align="center">
-  <img src="assets/ux-trainer-bento.png" alt="UX Trainer Ecosystem Bento" width="100%" />
-</p>
+Инструменты, которые я сделал, потому что самому не хватало их в работе.
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <h4>📱 Native iOS App</h4>
-      <p>Built in pure <b>SwiftUI</b> following Apple HIG &amp; Liquid Glass. Native haptics, procedural audio feedback, 12 tiltable 3D medals, interactive 6-axis Skill Radar, and 2 WidgetKit home-screen widgets.</p>
-      <p><a href="https://github.com/cybertatar/ux-trainer-ios"><b>Repository &amp; SideStore Guide →</b></a></p>
+    <td width="50%" valign="top">
+      <a href="https://github.com/cybertatar/figmareachmap">
+        <img src="https://raw.githubusercontent.com/cybertatar/figmareachmap/main/assets/community/cover-1920x960.png" alt="ReachMap" width="100%" />
+      </a>
+      <h3>ReachMap</h3>
+      <p>Тепловые карты досягаемости большого пальца прямо поверх макета. Зоны считаются не по растянутой картинке, а в реальных миллиметрах под физический размер экрана конкретного устройства. Плагин сам проверяет кнопки на досягаемость, размер тап-зоны, отступы и попадание в сгиб складных телефонов. Работает полностью локально и ничего не ломает в файле.</p>
+      <p><a href="https://github.com/cybertatar/figmareachmap"><b>Смотреть плагин →</b></a></p>
     </td>
-    <td width="33%" valign="top">
-      <h4>🤖 Native Android App</h4>
-      <p>Built in <b>Kotlin + Jetpack Compose</b> on <b>Material 3 Expressive</b>. Material You dynamic theming, native AndroidSVG Canvas rendering for all 613 wireframes, swipeable tabs, and 2 Material 3 widgets.</p>
-      <p><a href="https://github.com/cybertatar/ux-trainer-android/releases/latest"><b>Download APK &amp; Repo →</b></a></p>
-    </td>
-    <td width="33%" valign="top">
-      <h4>✈️ Telegram Mini App</h4>
-      <p>Zero-install web client inside Telegram with real-time streak &amp; calendar sync across iOS and Android, full RU/EN localization, interactive Skill Radar, and shareable profile cards.</p>
-      <p><a href="https://t.me/uxuitrainer_bot"><b>Open @uxuitrainer_bot →</b></a></p>
+    <td width="50%" valign="top">
+      <a href="https://github.com/cybertatar/tgminiappfigmaplugin">
+        <img src="https://raw.githubusercontent.com/cybertatar/tgminiappfigmaplugin/main/store/cover.png" alt="Native Kit for Telegram Mini Apps" width="100%" />
+      </a>
+      <h3>Native Kit for Telegram Mini Apps</h3>
+      <p>Плагин для дизайна нативных мини-аппов, которые берут цвета из темы пользователя в Telegram. У одного iOS в светлой теме, у другого Android в тёмной, у третьего кастомная фиолетовая, и угадать цвета заранее нельзя. Native Kit превращает тему Telegram в переменные Figma, показывает каждый экран во всех темах в один клик и ловит нечитаемые сочетания до передачи в разработку.</p>
+      <p><a href="https://github.com/cybertatar/tgminiappfigmaplugin"><b>Смотреть плагин →</b></a></p>
     </td>
   </tr>
 </table>
 
 ---
 
-### Other Tools & Side Quests
+## 📐 Продуктовые кейсы
 
-- **[figmareachmap](https://github.com/cybertatar/figmareachmap)**: Figma plugin built in TypeScript for visualizing thumb reachability zones on mobile frames.
-- **[tgminiappfigmaplugin](https://github.com/cybertatar/tgminiappfigmaplugin)**: Figma plugin for previewing and prototyping Telegram Mini App safe areas and layouts.
-- **[telegramspeedreader](https://github.com/cybertatar/telegramspeedreader)**: Telegram Mini App for RSVP speed-reading uploaded books right inside Telegram.
-- **[YouTubeMusicTimecodePlugin](https://github.com/cybertatar/YouTubeMusicTimecodePlugin)**: lightweight browser extension adding clickable timestamp navigation to YouTube Music.
+Здесь видно, как я думаю: от исследования и гипотез до дизайн-системы и прототипа.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Cyclone</h3>
+      <p>Концепт торрент-клиента нового поколения сразу на четыре платформы: macOS, Windows 11, веб и Android на Material 3. Полный путь продукта задокументирован: анализ рынка, гипотезы, дизайн-система на Figma Variables, 90 экранов и разбор решений на стыке дизайна и разработки.</p>
+      <p><a href="https://github.com/cybertatar/cycloneDOC"><b>Документация кейса →</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Конфигуратор КТРУ с ИИ-ассистентом</h3>
+      <p>Рабочее место специалиста по госзакупкам (44-ФЗ), где ИИ берёт на себя рутину: переносит заявку врача в поля КТРУ и подсвечивает лишнее. Но решение всегда остаётся за человеком (принцип human-in-the-loop). Исследование, user flow, дизайн-система и живой прототип.</p>
+      <p><a href="https://cybertatar.github.io/testquest/"><b>Живое демо →</b></a> &nbsp; <a href="https://github.com/cybertatar/testquest">Репозиторий</a></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### Craft & Stack
+## 📱 UX-тренажёр
 
-`Product Design` `Design Systems` `Apple HIG` `Material 3 Expressive` `WCAG` `SwiftUI` `Kotlin & Jetpack Compose` `React & TypeScript` `Cloudflare Workers & D1` `Figma Plugin API`
+Мой главный сайд-проект: бесплатный тренажёр по UX/UI без рекламы. 25 тем, 174 урока, 1 586 вопросов в 8 механиках и 613 собственных вайрфреймов на русском и английском. Вырос из случайного эксперимента в экосистему на три платформы с общей синхронизацией прогресса, и каждая версия собрана нативно, без веб-обёрток.
+
+<p align="center">
+  <img src="assets/ux-trainer-bento.png" alt="UX-тренажёр" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://t.me/uxuitrainer_bot"><b>Telegram Mini App</b></a> &nbsp;|&nbsp;
+  <a href="https://github.com/cybertatar/ux-trainer-ios"><b>iOS на SwiftUI</b></a> &nbsp;|&nbsp;
+  <a href="https://github.com/cybertatar/ux-trainer-android"><b>Android на Material 3 Expressive</b></a>
+</p>
+
+---
+
+## ✈️ Мини-аппы для Telegram
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Vermis librorum</h3>
+      <p>Книжный червь для скорочтения. Кидаешь боту EPUB, FB2, PDF или TXT и читаешь прямо в Telegram по одному слову в центре экрана, без бегающего по строкам взгляда.</p>
+      <p><a href="https://github.com/cybertatar/telegramspeedreader"><b>Репозиторий →</b></a> &nbsp; <a href="https://cybertatar.github.io/telegramspeedreader/">Веб-версия</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Раскраски для Procreate</h3>
+      <p>Каталог раскрасок и превращение любого фото в раскраску для iPad. Фото раскладывается на векторные слои цвета и контура с замкнутыми областями, так что заливка в Procreate работает сразу. Экспорт в PSD со слоями и палитрой.</p>
+      <p><a href="https://github.com/cybertatar/procreateipadpaint"><b>Репозиторий →</b></a></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🎮 Для души
+
+Проекты, которые я сделал, потому что было смешно. Но сделал всерьёз: с нормальным UX, установкой и инструкциями.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Будь здоров</h3>
+      <p>Приложение для Mac живёт в меню-баре с иконкой Ленина, слушает микрофон и на каждый чих отвечает «Будь здоров!». Распознавание полностью на устройстве через Apple SoundAnalysis, звук никуда не уходит.</p>
+      <p><a href="https://github.com/cybertatar/budzdorov"><b>Скачать для macOS →</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Санбой Шаман</h3>
+      <p>Пишешь «Привет, как дела?», жмёшь Enter, а уходит сообщение в стиле Пророка Санбоя. Пока печатаешь, над строкой пиксельный шаман бьёт в бубен. Работает в Telegram, WhatsApp, Slack и Discord.</p>
+      <p><a href="https://github.com/cybertatar/sunnyshamanlang"><b>Репозиторий →</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>=Добро и позитив=</h3>
+      <p>Брат-близнец Шамана: оборачивает твои сообщения в фирменные знаки равенства Сергея Симонова. Ставится одной командой в Терминале.</p>
+      <p><a href="https://github.com/cybertatar/DOBROANDPOZITIV"><b>Репозиторий →</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>OZON ETERNAL</h3>
+      <p>Шуточный пиксельный roguelike в духе Hades про легендарного Ozon671games: бои комната за комнатой и похмелье после каждой смерти. Пока преальфа, но уже есть сборки под macOS и Windows.</p>
+      <p><a href="https://github.com/cybertatar/OZONETERNALgame"><b>Скачать игру →</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>Таймкоды для YouTube Music</h3>
+      <p>YouTube Music прячет описание и комментарии, а треклист концерта обычно лежит именно там. Скрипт сам находит таймкоды и показывает их отдельной панелью прямо в плеере.</p>
+      <p><a href="https://github.com/cybertatar/YouTubeMusicTimecodePlugin"><b>Установить скрипт →</b></a></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🛠 С чем работаю
+
+**Дизайн:** продуктовый дизайн, исследования, дизайн-системы, Figma Variables, Apple HIG, Material 3, WCAG
+
+**Довожу до релиза на:** SwiftUI, Kotlin и Jetpack Compose, React и TypeScript, Cloudflare Workers, Figma Plugin API, Godot
 
 ---
 
 <p align="center">
-  Portfolio: <a href="https://tyncherov.design"><b>tyncherov.design</b></a> &nbsp;|&nbsp; Channel: <a href="https://t.me/daniiltyncherov"><b>@daniiltyncherov</b></a>
+  <a href="https://tyncherov.design"><b>tyncherov.design</b></a> &nbsp;|&nbsp; <a href="https://t.me/daniiltyncherov"><b>@daniiltyncherov</b></a>
 </p>
