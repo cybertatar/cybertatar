@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/hero-animated.svg" alt="Daniil Tyncherov, Product Designer" width="100%" />
+  <img src="assets/hero-hyrule.svg" alt="Daniil Tyncherov, Product Designer" width="100%" />
 </p>
 
 <p align="center">
-  <img src="assets/role-ticker.svg" alt="Product Designer who ships real apps and tools" width="88%" />
+  <img src="assets/role-ticker-hyrule.svg" alt="Product Designer who ships real apps and tools" width="88%" />
 </p>
 
 <p align="center">
@@ -134,6 +134,6 @@ Side quests I made because the idea made me laugh, still polished with proper UX
 
 <p align="center">
   <a href="https://tyncherov.design">
-    <img src="assets/footer-wave.svg" alt="Designed in Figma. Shipped to real users." width="100%" />
+    <img src="assets/footer-hyrule.svg" alt="It's dangerous to go alone! Take a designer who ships." width="100%" />
   </a>
 </p>
