@@ -4,26 +4,26 @@
 
 <p align="center">
   <a href="https://tyncherov.design">
-    <img src="https://img.shields.io/badge/Портфолио-tyncherov.design-111521?style=for-the-badge&logo=safari&logoColor=white" alt="Портфолио" />
+    <img src="https://img.shields.io/badge/Portfolio-tyncherov.design-111521?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://t.me/daniiltyncherov">
-    <img src="https://img.shields.io/badge/Канал-@daniiltyncherov-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram-канал" />
+    <img src="https://img.shields.io/badge/Telegram-@daniiltyncherov-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Channel" />
   </a>
 </p>
 
-## Привет, я Даниил
+## Hi, I'm Daniil
 
-Продуктовый дизайнер из Санкт-Петербурга. Люблю, когда идея не застревает в макетах, а доезжает до живых пользователей. Поэтому по вечерам я не только рисую в Figma, но и сам довожу свои проекты до релиза: плагины для Figma, нативные приложения под iOS и Android, мини-аппы в Telegram, утилиты для Mac и даже одну игру.
+Product designer based in Saint Petersburg. I hate watching good ideas stall inside static mockups, so I like taking them all the way to real users. Outside of Figma, I build and ship my own tools and products: Figma plugins, native iOS and Android apps, Telegram Mini Apps, macOS utilities, and even a roguelike game.
 
-Мне важны честная иерархия, доступность, нативность под каждую платформу (Apple HIG, Material 3) и интерфейсы, которыми приятно пользоваться руками, а не только смотреть на них в Dribbble.
+I care deeply about honest hierarchy, accessibility, native platform craft (Apple HIG, Material 3), and interfaces that feel genuinely good in your hands, not just on a Dribbble shot.
 
-Сейчас ищу новую продуктовую команду. Если вы как раз такая, [пишите](https://t.me/daniiltyncherov).
+I'm currently looking for my next product team. If you're hiring a designer who ships, [say hi](https://t.me/daniiltyncherov).
 
 ---
 
-## 🧩 Плагины для Figma
+## 🧩 Figma Plugins
 
-Инструменты, которые я сделал, потому что самому не хватало их в работе.
+Tools I built because I kept wishing they existed during real product work.
 
 <table>
   <tr>
@@ -32,123 +32,102 @@
         <img src="https://raw.githubusercontent.com/cybertatar/figmareachmap/main/assets/community/cover-1920x960.png" alt="ReachMap" width="100%" />
       </a>
       <h3>ReachMap</h3>
-      <p>Тепловые карты досягаемости большого пальца прямо поверх макета. Зоны считаются не по растянутой картинке, а в реальных миллиметрах под физический размер экрана конкретного устройства. Плагин сам проверяет кнопки на досягаемость, размер тап-зоны, отступы и попадание в сгиб складных телефонов. Работает полностью локально и ничего не ломает в файле.</p>
-      <p><a href="https://github.com/cybertatar/figmareachmap"><b>Смотреть плагин →</b></a></p>
+      <p>Ergonomic thumb reachability heatmaps right on top of your Figma frames. Zones are calculated in real physical millimeters per device screen size rather than stretched overlays. It also audits tap target sizes, spacing, and foldable hinge overlaps. 100% local and non-destructive.</p>
+      <p><a href="https://github.com/cybertatar/figmareachmap"><b>Explore plugin →</b></a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/cybertatar/tgminiappfigmaplugin">
         <img src="https://raw.githubusercontent.com/cybertatar/tgminiappfigmaplugin/main/store/cover.png" alt="Native Kit for Telegram Mini Apps" width="100%" />
       </a>
       <h3>Native Kit for Telegram Mini Apps</h3>
-      <p>Плагин для дизайна нативных мини-аппов, которые берут цвета из темы пользователя в Telegram. У одного iOS в светлой теме, у другого Android в тёмной, у третьего кастомная фиолетовая, и угадать цвета заранее нельзя. Native Kit превращает тему Telegram в переменные Figma, показывает каждый экран во всех темах в один клик и ловит нечитаемые сочетания до передачи в разработку.</p>
-      <p><a href="https://github.com/cybertatar/tgminiappfigmaplugin"><b>Смотреть плагин →</b></a></p>
+      <p>A plugin for designing Telegram Mini Apps that actually respect the user's dynamic Telegram theme. One user is on iOS Light, another on Android Dark, a third on a custom purple palette. Native Kit turns Telegram themes into Figma Variables, previews every screen across themes in one click, and catches contrast issues before handoff.</p>
+      <p><a href="https://github.com/cybertatar/tgminiappfigmaplugin"><b>Explore plugin →</b></a></p>
     </td>
   </tr>
 </table>
 
 ---
 
-## 📐 Продуктовые кейсы
+## 📱 UX Trainer
 
-Здесь видно, как я думаю: от исследования и гипотез до дизайн-системы и прототипа.
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Cyclone</h3>
-      <p>Концепт торрент-клиента нового поколения сразу на четыре платформы: macOS, Windows 11, веб и Android на Material 3. Полный путь продукта задокументирован: анализ рынка, гипотезы, дизайн-система на Figma Variables, 90 экранов и разбор решений на стыке дизайна и разработки.</p>
-      <p><a href="https://github.com/cybertatar/cycloneDOC"><b>Документация кейса →</b></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Конфигуратор КТРУ с ИИ-ассистентом</h3>
-      <p>Рабочее место специалиста по госзакупкам (44-ФЗ), где ИИ берёт на себя рутину: переносит заявку врача в поля КТРУ и подсвечивает лишнее. Но решение всегда остаётся за человеком (принцип human-in-the-loop). Исследование, user flow, дизайн-система и живой прототип.</p>
-      <p><a href="https://cybertatar.github.io/testquest/"><b>Живое демо →</b></a> &nbsp; <a href="https://github.com/cybertatar/testquest">Репозиторий</a></p>
-    </td>
-  </tr>
-</table>
-
----
-
-## 📱 UX-тренажёр
-
-Мой главный сайд-проект: бесплатный тренажёр по UX/UI без рекламы. 25 тем, 174 урока, 1 586 вопросов в 8 механиках и 613 собственных вайрфреймов на русском и английском. Вырос из случайного эксперимента в экосистему на три платформы с общей синхронизацией прогресса, и каждая версия собрана нативно, без веб-обёрток.
+My flagship side project: a free, ad-free UX/UI trainer with 25 topics, 174 lessons, 1,586 questions across 8 interactive mechanics, and 613 custom wireframes in both Russian and English. It started as a weekend experiment and grew into a three-platform ecosystem with shared cloud progress sync, built natively for each platform with zero WebView wrappers.
 
 <p align="center">
-  <img src="assets/ux-trainer-bento.png" alt="UX-тренажёр" width="100%" />
+  <img src="assets/ux-trainer-bento.png" alt="UX Trainer Ecosystem" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://t.me/uxuitrainer_bot"><b>Telegram Mini App</b></a> &nbsp;|&nbsp;
-  <a href="https://github.com/cybertatar/ux-trainer-ios"><b>iOS на SwiftUI</b></a> &nbsp;|&nbsp;
-  <a href="https://github.com/cybertatar/ux-trainer-android"><b>Android на Material 3 Expressive</b></a>
+  <a href="https://github.com/cybertatar/ux-trainer-ios"><b>Native iOS (SwiftUI)</b></a> &nbsp;|&nbsp;
+  <a href="https://github.com/cybertatar/ux-trainer-android"><b>Native Android (Material 3 Expressive)</b></a>
 </p>
 
 ---
 
-## ✈️ Мини-аппы для Telegram
+## ✈️ Telegram Mini Apps
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>Vermis librorum</h3>
-      <p>Книжный червь для скорочтения. Кидаешь боту EPUB, FB2, PDF или TXT и читаешь прямо в Telegram по одному слову в центре экрана, без бегающего по строкам взгляда.</p>
-      <p><a href="https://github.com/cybertatar/telegramspeedreader"><b>Репозиторий →</b></a> &nbsp; <a href="https://cybertatar.github.io/telegramspeedreader/">Веб-версия</a></p>
+      <p>An RSVP speed-reading companion inside Telegram. Drop any EPUB, FB2, PDF, or TXT book into the bot and read one word at a time at the center of the screen without scanning across lines.</p>
+      <p><a href="https://github.com/cybertatar/telegramspeedreader"><b>Repository →</b></a> &nbsp; <a href="https://cybertatar.github.io/telegramspeedreader/">Web Demo</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>Раскраски для Procreate</h3>
-      <p>Каталог раскрасок и превращение любого фото в раскраску для iPad. Фото раскладывается на векторные слои цвета и контура с замкнутыми областями, так что заливка в Procreate работает сразу. Экспорт в PSD со слоями и палитрой.</p>
-      <p><a href="https://github.com/cybertatar/procreateipadpaint"><b>Репозиторий →</b></a></p>
+      <h3>Coloring Books for Procreate</h3>
+      <p>A coloring book catalog and photo-to-coloring-page converter for iPad. Turns any photo into clean vector Color and Outline layers with closed regions so Procreate ColorDrop works immediately, exporting layered PSDs, SVG files, and color swatches.</p>
+      <p><a href="https://github.com/cybertatar/procreateipadpaint"><b>Repository →</b></a></p>
     </td>
   </tr>
 </table>
 
 ---
 
-## 🎮 Для души
+## 🎮 Built for Fun, Shipped Seriously
 
-Проекты, которые я сделал, потому что было смешно. Но сделал всерьёз: с нормальным UX, установкой и инструкциями.
+Side quests I made because the idea made me laugh, still polished with proper UX, installers, and docs.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>Будь здоров</h3>
-      <p>Приложение для Mac живёт в меню-баре с иконкой Ленина, слушает микрофон и на каждый чих отвечает «Будь здоров!». Распознавание полностью на устройстве через Apple SoundAnalysis, звук никуда не уходит.</p>
-      <p><a href="https://github.com/cybertatar/budzdorov"><b>Скачать для macOS →</b></a></p>
+      <h3>Bud Zdorov (Bless You)</h3>
+      <p>A macOS menu-bar utility that listens locally through Apple's on-device SoundAnalysis and immediately says "Bless you!" (in Russian) whenever you sneeze. Audio never leaves your Mac.</p>
+      <p><a href="https://github.com/cybertatar/budzdorov"><b>Download for macOS →</b></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>Санбой Шаман</h3>
-      <p>Пишешь «Привет, как дела?», жмёшь Enter, а уходит сообщение в стиле Пророка Санбоя. Пока печатаешь, над строкой пиксельный шаман бьёт в бубен. Работает в Telegram, WhatsApp, Slack и Discord.</p>
-      <p><a href="https://github.com/cybertatar/sunnyshamanlang"><b>Репозиторий →</b></a></p>
+      <h3>Sunboy Shaman</h3>
+      <p>A macOS app that turns ordinary outgoing messages across Telegram, WhatsApp, Slack, and Discord into Prophet Sunboy's signature style while an animated pixel shaman plays a tambourine above your input field.</p>
+      <p><a href="https://github.com/cybertatar/sunnyshamanlang"><b>Repository →</b></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>=Добро и позитив=</h3>
-      <p>Брат-близнец Шамана: оборачивает твои сообщения в фирменные знаки равенства Сергея Симонова. Ставится одной командой в Терминале.</p>
-      <p><a href="https://github.com/cybertatar/DOBROANDPOZITIV"><b>Репозиторий →</b></a></p>
+      <h3>=Dobro i Pozitiv=</h3>
+      <p>Shaman's twin brother for macOS: wraps your outgoing messages in Sergei Simonov's signature <code>=...=</code> framing across messengers and browsers. Installs with one terminal command.</p>
+      <p><a href="https://github.com/cybertatar/DOBROANDPOZITIV"><b>Repository →</b></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>OZON ETERNAL</h3>
-      <p>Шуточный пиксельный roguelike в духе Hades про легендарного Ozon671games: бои комната за комнатой и похмелье после каждой смерти. Пока преальфа, но уже есть сборки под macOS и Windows.</p>
-      <p><a href="https://github.com/cybertatar/OZONETERNALgame"><b>Скачать игру →</b></a></p>
+      <p>A comedic pixel-art Hades-inspired roguelike built in Godot with room-by-room combat and a hangover after every run. Pre-alpha, with playable macOS and Windows builds.</p>
+      <p><a href="https://github.com/cybertatar/OZONETERNALgame"><b>Download game →</b></a></p>
     </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h3>Таймкоды для YouTube Music</h3>
-      <p>YouTube Music прячет описание и комментарии, а треклист концерта обычно лежит именно там. Скрипт сам находит таймкоды и показывает их отдельной панелью прямо в плеере.</p>
-      <p><a href="https://github.com/cybertatar/YouTubeMusicTimecodePlugin"><b>Установить скрипт →</b></a></p>
+      <h3>YouTube Music Timecodes</h3>
+      <p>YouTube Music hides video descriptions and comments, which is usually where live set tracklists live. This userscript parses timecodes automatically and adds a clickable tracklist panel right inside the web player.</p>
+      <p><a href="https://github.com/cybertatar/YouTubeMusicTimecodePlugin"><b>Install script →</b></a></p>
     </td>
   </tr>
 </table>
 
 ---
 
-## 🛠 С чем работаю
+## 🛠 Craft &amp; Stack
 
-**Дизайн:** продуктовый дизайн, исследования, дизайн-системы, Figma Variables, Apple HIG, Material 3, WCAG
+**Design:** Product Design, User Research, Design Systems, Figma Variables, Apple HIG, Material 3, WCAG Accessibility
 
-**Довожу до релиза на:** SwiftUI, Kotlin и Jetpack Compose, React и TypeScript, Cloudflare Workers, Figma Plugin API, Godot
+**Shipped with:** SwiftUI, Kotlin &amp; Jetpack Compose, React &amp; TypeScript, Cloudflare Workers, Figma Plugin API, Godot
 
 ---
 
