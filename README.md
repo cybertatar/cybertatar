@@ -7,12 +7,9 @@
 </p>
 
 <p align="center">
-  <a href="https://tyncherov.design">
-    <img src="https://img.shields.io/badge/Portfolio-tyncherov.design-111521?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://t.me/daniiltyncherov">
-    <img src="https://img.shields.io/badge/Telegram-@daniiltyncherov-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Channel" />
-  </a>
+  <a href="https://tyncherov.design"><img src="assets/btn-portfolio.svg" alt="Portfolio: tyncherov.design" height="46" /></a>
+  &nbsp;&nbsp;
+  <a href="https://t.me/daniiltyncherov"><img src="assets/btn-telegram.svg" alt="Telegram: @daniiltyncherov" height="46" /></a>
 </p>
 
 ## Hi, I'm Daniil

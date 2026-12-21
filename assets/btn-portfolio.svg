@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 46" width="256" height="46" role="img" aria-label="Portfolio: tyncherov.design">
+  <defs>
+    <clipPath id="bClip1">
+      <rect x="1" y="1" width="254" height="44" rx="14"/>
+    </clipPath>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#172338"/>
+      <stop offset="100%" stop-color="#0B1322"/>
+    </linearGradient>
+    <linearGradient id="border1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FACC15" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#FEF08A" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#CA8A04" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="sheen1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FEF08A" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FEF08A" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FEF08A" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Inter, sans-serif; }
+    .mono { font-family: "SF Mono", "JetBrains Mono", ui-monospace, Menlo, monospace; }
+    @keyframes sweep1 {
+      0% { transform: translateX(-120px) skewX(-22deg); }
+      40%, 100% { transform: translateX(340px) skewX(-22deg); }
+    }
+    .s1 { animation: sweep1 6.5s ease-in-out infinite; }
+  </style>
+  <g clip-path="url(#bClip1)">
+    <rect x="1" y="1" width="254" height="44" rx="14" fill="url(#bg1)"/>
+    <rect class="s1" x="0" y="0" width="76" height="46" fill="url(#sheen1)"/>
+    <!-- Golden Triforce Mini Icon -->
+    <g transform="translate(26, 13)">
+      <polygon points="8,0 12.5,8 3.5,8" fill="#FACC15"/>
+      <polygon points="3.5,8 8,16 -1,16" fill="#FACC15"/>
+      <polygon points="12.5,8 17,16 8,16" fill="#FACC15"/>
+    </g>
+    <!-- Labels -->
+    <text x="54" y="19" class="mono" font-size="9.5" font-weight="700" letter-spacing="0.09em" fill="#FDE68A" opacity="0.88">PORTFOLIO</text>
+    <text x="54" y="34" class="sans" font-size="14" font-weight="700" fill="#FFFBEB">tyncherov.design</text>
+    <!-- Arrow -->
+    <path d="M228 23 H238 M234 19 L238 23 L234 27" fill="none" stroke="#FDE68A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <rect x="1" y="1" width="254" height="44" rx="14" fill="none" stroke="url(#border1)" stroke-width="1.3"/>
+</svg>
