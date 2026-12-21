@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="assets/hero-banner.png" alt="Daniil Tyncherov, Product Designer" width="100%" />
+  <img src="assets/hero-animated.svg" alt="Daniil Tyncherov, Product Designer" width="100%" />
+</p>
+
+<p align="center">
+  <img src="assets/role-ticker.svg" alt="Product Designer who ships real apps and tools" width="88%" />
 </p>
 
 <p align="center">
@@ -118,6 +122,10 @@ Side quests I made because the idea made me laugh, still polished with proper UX
 
 ## 🛠 Craft &amp; Stack
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=figma,swift,kotlin,react,ts,vite,cloudflare,godot&theme=dark" alt="Tech & Design Stack" />
+</p>
+
 **Design:** Product Design, User Research, Design Systems, Figma Variables, Apple HIG, Material 3, WCAG Accessibility
 
 **Shipped with:** SwiftUI, Kotlin &amp; Jetpack Compose, React &amp; TypeScript, Cloudflare Workers, Figma Plugin API, Godot
@@ -125,5 +133,7 @@ Side quests I made because the idea made me laugh, still polished with proper UX
 ---
 
 <p align="center">
-  <a href="https://tyncherov.design"><b>tyncherov.design</b></a> &nbsp;|&nbsp; <a href="https://t.me/daniiltyncherov"><b>@daniiltyncherov</b></a>
+  <a href="https://tyncherov.design">
+    <img src="assets/footer-wave.svg" alt="Designed in Figma. Shipped to real users." width="100%" />
+  </a>
 </p>

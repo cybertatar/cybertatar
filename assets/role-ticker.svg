@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 44" width="880" height="44" role="img" aria-label="Role ticker">
+  <style>
+    .mono {
+      font-family: "SF Mono", "JetBrains Mono", ui-monospace, Menlo, monospace;
+      font-size: 17px;
+      font-weight: 600;
+      fill: #7DA8FF;
+    }
+    @keyframes cycle1 {
+      0%, 21% { opacity: 1; transform: translateY(0px); }
+      24%, 97% { opacity: 0; transform: translateY(-6px); }
+      100% { opacity: 1; transform: translateY(0px); }
+    }
+    @keyframes cycle2 {
+      0%, 23% { opacity: 0; transform: translateY(6px); }
+      26%, 46% { opacity: 1; transform: translateY(0px); }
+      49%, 100% { opacity: 0; transform: translateY(-6px); }
+    }
+    @keyframes cycle3 {
+      0%, 48% { opacity: 0; transform: translateY(6px); }
+      51%, 71% { opacity: 1; transform: translateY(0px); }
+      74%, 100% { opacity: 0; transform: translateY(-6px); }
+    }
+    @keyframes cycle4 {
+      0%, 73% { opacity: 0; transform: translateY(6px); }
+      76%, 96% { opacity: 1; transform: translateY(0px); }
+      99%, 100% { opacity: 0; transform: translateY(-6px); }
+    }
+    .t1 { animation: cycle1 14s ease-in-out infinite; }
+    .t2 { animation: cycle2 14s ease-in-out infinite; }
+    .t3 { animation: cycle3 14s ease-in-out infinite; }
+    .t4 { animation: cycle4 14s ease-in-out infinite; }
+  </style>
+  <text x="440" y="28" text-anchor="middle" class="mono t1">Product Designer taking ideas from Figma to live users</text>
+  <text x="440" y="28" text-anchor="middle" class="mono t2">Figma Plugins, Design Systems &amp; Interactive Prototypes</text>
+  <text x="440" y="28" text-anchor="middle" class="mono t3">Native iOS (SwiftUI), Android (Material 3) &amp; Telegram</text>
+  <text x="440" y="28" text-anchor="middle" class="mono t4">Careful hierarchy, accessibility &amp; real platform craft</text>
+</svg>

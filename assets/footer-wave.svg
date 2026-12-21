@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="1200" height="130" role="img" aria-label="Footer wave">
+  <defs>
+    <clipPath id="footerClip">
+      <rect x="0" y="0" width="1200" height="130" rx="20"/>
+    </clipPath>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B0F1A"/>
+      <stop offset="50%" stop-color="#111A2E"/>
+      <stop offset="100%" stop-color="#0B0F1A"/>
+    </linearGradient>
+    <linearGradient id="w1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0.32"/>
+    </linearGradient>
+    <linearGradient id="w2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#60A5FA" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Inter, sans-serif; }
+    @keyframes waveFlowA {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-600px); }
+    }
+    @keyframes waveFlowB {
+      0% { transform: translateX(-600px); }
+      100% { transform: translateX(0px); }
+    }
+    .wave-a { animation: waveFlowA 12s linear infinite; }
+    .wave-b { animation: waveFlowB 16s linear infinite; }
+  </style>
+  <g clip-path="url(#footerClip)">
+    <rect width="1200" height="130" fill="url(#fBg)"/>
+    <path class="wave-a" d="M0,78 C150,36 300,112 450,72 C525,52 562,64 600,78 C750,36 900,112 1050,72 C1125,52 1162,64 1200,78 C1350,36 1500,112 1650,72 C1725,52 1762,64 1800,78 L1800,140 L0,140 Z" fill="url(#w1)"/>
+    <path class="wave-b" d="M0,92 C150,118 300,52 450,86 C525,103 562,98 600,92 C750,118 900,52 1050,86 C1125,103 1162,98 1200,92 C1350,118 1500,52 1650,86 C1725,103 1762,98 1800,92 L1800,140 L0,140 Z" fill="url(#w2)"/>
+    <text x="600" y="64" text-anchor="middle" class="sans" font-size="16" font-weight="600" letter-spacing="-0.01em" fill="#E2E8F8">Designed in Figma. Shipped to real users.</text>
+    <text x="600" y="88" text-anchor="middle" class="sans" font-size="12.5" font-weight="500" fill="#8FA3C7">tyncherov.design  /  @daniiltyncherov</text>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="128.5" rx="19.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1.5"/>
+</svg>
