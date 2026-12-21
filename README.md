@@ -60,7 +60,6 @@ A free, ad-free, offline-capable learning ecosystem for UX/UI designers: **25 to
 - **[tgminiappfigmaplugin](https://github.com/cybertatar/tgminiappfigmaplugin)**: Figma plugin for previewing and prototyping Telegram Mini App safe areas and layouts.
 - **[telegramspeedreader](https://github.com/cybertatar/telegramspeedreader)**: Telegram Mini App for RSVP speed-reading uploaded books right inside Telegram.
 - **[YouTubeMusicTimecodePlugin](https://github.com/cybertatar/YouTubeMusicTimecodePlugin)**: lightweight browser extension adding clickable timestamp navigation to YouTube Music.
-- **[livewallpapersMacOS-iOS-iPadOS](https://github.com/cybertatar/livewallpapersMacOS-iOS-iPadOS)**: curated live wallpapers packaged for macOS, iOS, and iPadOS.
 
 ---
 
