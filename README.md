@@ -64,19 +64,19 @@ My flagship side project: a free, ad-free UX/UI trainer with 25 topics, 174 less
 
 ---
 
-## ✈️ Telegram Mini Apps
+## ⚙️ Tools &amp; Utilities
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>Vermis librorum</h3>
-      <p>An RSVP speed-reading companion inside Telegram. Drop any EPUB, FB2, PDF, or TXT book into the bot and read one word at a time at the center of the screen without scanning across lines.</p>
+      <p>An RSVP speed-reading Telegram Mini App. Drop any EPUB, FB2, PDF, or TXT book into the bot and read one word at a time at the center of the screen without scanning across lines.</p>
       <p><a href="https://github.com/cybertatar/telegramspeedreader"><b>Repository →</b></a> &nbsp; <a href="https://cybertatar.github.io/telegramspeedreader/">Web Demo</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>Coloring Books for Procreate</h3>
-      <p>A coloring book catalog and photo-to-coloring-page converter for iPad. Turns any photo into clean vector Color and Outline layers with closed regions so Procreate ColorDrop works immediately, exporting layered PSDs, SVG files, and color swatches.</p>
-      <p><a href="https://github.com/cybertatar/procreateipadpaint"><b>Repository →</b></a></p>
+      <h3>YouTube Music Timecodes</h3>
+      <p>YouTube Music hides video descriptions and comments, which is usually where live set tracklists live. This userscript parses timecodes automatically and adds a clickable tracklist panel right inside the web player.</p>
+      <p><a href="https://github.com/cybertatar/YouTubeMusicTimecodePlugin"><b>Install script →</b></a></p>
     </td>
   </tr>
 </table>
@@ -110,13 +110,6 @@ Side quests I made because the idea made me laugh, still polished with proper UX
       <h3>OZON ETERNAL</h3>
       <p>A comedic pixel-art Hades-inspired roguelike built in Godot with room-by-room combat and a hangover after every run. Pre-alpha, with playable macOS and Windows builds.</p>
       <p><a href="https://github.com/cybertatar/OZONETERNALgame"><b>Download game →</b></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>YouTube Music Timecodes</h3>
-      <p>YouTube Music hides video descriptions and comments, which is usually where live set tracklists live. This userscript parses timecodes automatically and adds a clickable tracklist panel right inside the web player.</p>
-      <p><a href="https://github.com/cybertatar/YouTubeMusicTimecodePlugin"><b>Install script →</b></a></p>
     </td>
   </tr>
 </table>
