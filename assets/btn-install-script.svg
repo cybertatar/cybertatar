@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 32" width="136" height="32" role="img" aria-label="Install script">
+  <defs>
+    <clipPath id="c"><rect x="1" y="1" width="134" height="30" rx="10"/></clipPath>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#142034"/>
+      <stop offset="100%" stop-color="#0C1322"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .t { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Inter, sans-serif; font-size: 12.5px; font-weight: 650; fill: #E0F2FE; }
+  </style>
+  <g clip-path="url(#c)">
+    <rect x="1" y="1" width="134" height="30" rx="10" fill="url(#bg)"/>
+    
+    
+    <text x="16" y="20.3" class="t">Install script</text>
+    <path d="M114 16.0 H123 M119.5 12.5 L123 16.0 L119.5 19.5" fill="none" stroke="#60A5FA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <rect x="1" y="1" width="134" height="30" rx="10" fill="none" stroke="#60A5FA" stroke-opacity="0.65" stroke-width="1.2"/>
+</svg>

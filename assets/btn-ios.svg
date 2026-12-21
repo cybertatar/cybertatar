@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 174 40" width="174" height="40" role="img" aria-label="iOS (SwiftUI)">
+  <defs>
+    <clipPath id="c"><rect x="1" y="1" width="172" height="38" rx="12"/></clipPath>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#15223B"/>
+      <stop offset="100%" stop-color="#0B1324"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .t { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Inter, sans-serif; font-size: 13.5px; font-weight: 650; fill: #EFF6FF; }
+    @keyframes sweep {
+      0% { transform: translateX(-90px) skewX(-22deg); }
+      38%, 100% { transform: translateX(264px) skewX(-22deg); }
+    }
+    .sh { animation: sweep 7s ease-in-out infinite 1.4s; }
+  </style>
+  <g clip-path="url(#c)">
+    <rect x="1" y="1" width="172" height="38" rx="12" fill="url(#bg)"/>
+    <rect class="sh" x="0" y="0" width="60" height="40" fill="#60A5FA" fill-opacity="0.14"/>
+    <g transform="translate(15, 11)"><rect x="1.5" y="0.5" width="11" height="17" rx="3" fill="none" stroke="#93C5FD" stroke-width="1.6"/><line x1="5.2" y1="14.8" x2="8.8" y2="14.8" stroke="#93C5FD" stroke-width="1.5" stroke-linecap="round"/></g>
+    <text x="40" y="24.8" class="t">iOS (SwiftUI)</text>
+    <path d="M152 20.0 H161 M157.5 16.5 L161 20.0 L157.5 23.5" fill="none" stroke="#60A5FA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <rect x="1" y="1" width="172" height="38" rx="12" fill="none" stroke="#60A5FA" stroke-opacity="0.65" stroke-width="1.2"/>
+</svg>

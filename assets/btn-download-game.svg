@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 156 32" width="156" height="32" role="img" aria-label="Download game">
+  <defs>
+    <clipPath id="c"><rect x="1" y="1" width="154" height="30" rx="10"/></clipPath>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#192338"/>
+      <stop offset="100%" stop-color="#0E1525"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .t { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Inter, sans-serif; font-size: 12.5px; font-weight: 650; fill: #FEF9C3; }
+  </style>
+  <g clip-path="url(#c)">
+    <rect x="1" y="1" width="154" height="30" rx="10" fill="url(#bg)"/>
+    
+    
+    <text x="16" y="20.3" class="t">Download game</text>
+    <path d="M134 16.0 H143 M139.5 12.5 L143 16.0 L139.5 19.5" fill="none" stroke="#FACC15" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <rect x="1" y="1" width="154" height="30" rx="10" fill="none" stroke="#FACC15" stroke-opacity="0.65" stroke-width="1.2"/>
+</svg>
